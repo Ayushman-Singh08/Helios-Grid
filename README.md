@@ -62,24 +62,7 @@
 
 <table>
   <tr>
-    <td align="center" width="260">
-      <a href="https://github.com/bhavyup">
-        <img src="https://avatars.githubusercontent.com/u/113595012?v=4" width="110" height="110" style="border-radius:50%; border:2px solid #d4af37;" alt="Bhavy Upreti" />
-      </a>
-      <br />
-      <strong style="font-size:15px; color:#d4af37;">Bhavy Upreti</strong>
-      <br />
-      <em style="font-size:12px; color:#a8b0bc;">Core Contributor · Full-Stack Architect · System Developer</em>
-      <br />
-      <sub style="font-size:11px; color:#7fb6a8;">
-        Simulation engine · PPO training pipeline<br/>
-        Dashboard design · Cloud infrastructure · DevOps Integration
-      </sub>
-      <br /><br />
-      <a href="https://github.com/bhavyup">
-        <img src="https://img.shields.io/badge/GitHub-bhavyup-0b0d12?style=for-the-badge&logo=github&logoColor=d4af37&labelColor=0b0d12" alt="GitHub" />
-      </a>
-    </td>
+   
     <td align="center" width="260">
       <a href="https://github.com/Ayushman-Singh08">
         <img src="https://avatars.githubusercontent.com/u/153157882?v=4" width="110" height="110" style="border-radius:50%; border:2px solid #7fb6a8;" alt="Ayushman Singh" />
