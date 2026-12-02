@@ -62,7 +62,6 @@
 
 <table>
   <tr>
-   
     <td align="center" width="260">
       <a href="https://github.com/Ayushman-Singh08">
         <img src="https://avatars.githubusercontent.com/u/153157882?v=4" width="110" height="110" style="border-radius:50%; border:2px solid #7fb6a8;" alt="Ayushman Singh" />
